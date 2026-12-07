@@ -1,11 +1,11 @@
 # Scaling and Load Balancing Architecture
 
 The goals of this lab are to:
-Create an Amazon Machine Image (AMI) from a running instance 
-Create a load balancer 
-Create a launch template and an Auto Scaling group
-Automatically scale new instances 
-Create Amazon CLoudwatch alarms and monitor the performane of the infrastucture 
+Create an Amazon Machine Image (AMI) from a running instance,
+Create a load balancer,
+Create a launch template and an Auto Scaling group,
+Automatically scale new instances,
+Create Amazon CLoudwatch alarms, and monitor the performane of the infrastucture 
 
 The initial structure would be this 
 
