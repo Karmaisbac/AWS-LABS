@@ -8,6 +8,7 @@ Automatically scale new instances
 Create Amazon CLoudwatch alarms and monitor the performane of the infrastucture 
 
 The initial structure would be this 
+
 <img width="763" height="492" alt="image" src="https://github.com/user-attachments/assets/76115306-fed8-4360-9e15-9b441492b7f5" />
 
 The end product should look like this 
